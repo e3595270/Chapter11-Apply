@@ -1,0 +1,102 @@
+/*
+    Sanjuana Salazar Morales
+	File Name: apply11.css
+	Current Date: November 28, 2026
+*/
+
+/* CSS reset */
+body, header, main, footer, h1, h2 {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Style rules for body and page container */
+body {
+	background-color: #d9e6f2;
+}
+
+#container {
+	width: 80%;
+	margin: 0 auto;
+    box-shadow: .5em .5em .5em #404040;
+}
+
+/* Style rules for header area */
+header h1 {
+	font-family: Verdana, Arial, sans-serif;
+	background-color: #264d73;
+	color: #fff;
+	padding: 1em;
+    text-align: center;
+}
+
+/* Style rules for main content  */
+main {
+	padding: 1.5em 2em;
+	background-color: #fff;
+	line-height: 1.5;
+}
+
+main p, li {
+    font: 1em/1.5 Helvetica, Arial, sans-serif;
+}
+
+main p {
+	margin-bottom: 1em;
+}
+
+main h2 {
+	font-family: Verdana, Arial, sans-serif;
+	color: #264d73;
+	margin-top: 1.2em;
+	margin-bottom: 0.5em;
+}
+
+main ul {
+	padding-left: 1.5em;
+}
+
+main li {
+	margin-bottom: 0.5em;
+}
+
+/* Style rule for the footer element */
+footer {
+	font-family: Helvetica, Arial, sans-serif;
+	font-size: .85em;
+	text-align: center;
+    padding: 2%;
+    background-color: #f2f6fa;
+	border-top: 2px solid #79a6d2;
+}
+
+footer p {
+	margin-bottom: 1em;
+	color: #264d73;
+	font-family: 'Times New Roman', Times, serif;
+}
+
+/* Preserve LinkedIN icon proportions*/
+footer img {
+	width: 6em;
+	max-width: 100%;
+	height: auto;
+	margin-top: 0.5em;
+}
+
+/* Media query for smaller screens */
+@media screen and (max-width: 600px){
+	#container { 
+		width: 95%;
+		margin: 1.5em auto;
+	}
+
+	main { 
+		padding: 1em;
+	}
+
+	header h1 {
+		font-size: 1.4em;
+	}
+}
